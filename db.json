@@ -1,0 +1,7 @@
+{
+  "posts": [
+    { "id": 1, "title": "The Future of Frontend", "category": "Technology", "author": "Maya Chen", "excerpt": "How component systems are reshaping digital products.", "body": "Modern frontend architecture favors composable, accessible components and thoughtful state boundaries.", "date": "2026-12-10" },
+    { "id": 2, "title": "A Better Morning Routine", "category": "Lifestyle", "author": "Leo Martin", "excerpt": "Small rituals that make busy mornings calmer.", "body": "Prepare the essentials the night before and protect ten quiet minutes for your own priorities.", "date": "2026-12-08" },
+    { "id": 3, "title": "Designing for Everyone", "category": "Design", "author": "Aisha Patel", "excerpt": "Accessibility is a design advantage.", "body": "Inclusive interfaces begin with clear hierarchy, keyboard support, readable contrast and resilient layouts.", "date": "2026-12-04" }
+  ]
+}
